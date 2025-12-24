@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+pytorch_cuda/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Models & Checkpoints
+models/
+*.pth
+*.bin
+*.safetensors
+reasoning_model_grpo/
+qwen_multi_gpu/
+reasoning_model_output/
+hf_upload/
+
+# Data
+data/raw/
+data/processed/
+*.csv
+*.json
+*.jsonl
+chroma_db/
+chroma_db_test/
+
+# Logs
+logs/
+*.log
+experiments/logs/
+wandb/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Plots & Visualizations
+*.png
+*.jpg
+*.pdf
+experiments/plots/
+
+# Cache
+.cache/
+*.cache
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Documentation builds
+docs/_build/
+site/

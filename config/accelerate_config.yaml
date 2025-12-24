@@ -1,0 +1,10 @@
+# Accelerate Configuration for 3-GPU Training
+# Run: accelerate launch train_multi_gpu.py
+
+compute_environment: LOCAL_MACHINE
+distributed_type: MULTI_GPU
+num_machines: 1
+num_processes: 3
+gpu_ids: '5,3,6'
+mixed_precision: bf16
+main_process_port: 29500
