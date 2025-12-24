@@ -161,9 +161,8 @@ model = AutoModelForCausalLM.from_pretrained(
 
 Apache 2.0 - See [LICENSE](LICENSE) for details.
 
-## 🤝 Contributing
 
-Contributions welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
+
 
 ## 📧 Contact
 
